@@ -1,0 +1,31 @@
+Prueba de las rutas /reportes
+
+1. POST /reportes
+Envié:
+{
+  "tipo": "Infraestructura",
+  "descripcion": "Daño en alumbrado público"
+}
+
+El servidor recibió los datos mediante req.body y los guardó en una
+lista (array) en memoria, asignándole un id automático al reporte.
+
+2. GET /reportes
+Respuesta obtenida:
+[
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+]
+
+Explicación:
+Al consultar la ruta GET /reportes, el servidor devuelve en formato
+JSON la lista completa de todos los reportes que se han registrado
+hasta el momento mediante la ruta POST. Esto demuestra que POST sirve
+para crear o agregar información nueva, mientras que GET sirve para
+consultar y visualizar los datos ya almacenados. Ambas rutas trabajan
+juntas para simular un sistema básico de reportes comunitarios: los
+ciudadanos envían sus reportes (POST) y cualquiera puede consultarlos
+después (GET).

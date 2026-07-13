@@ -1,0 +1,18 @@
+Ejemplo 1:
+{
+  "tipo": "Infraestructura",
+  "descripcion": "Daño en alumbrado público"
+}
+
+Ejemplo 2:
+{
+  "tipo": "Ambiente",
+  "descripcion": "Acumulación de residuos en una zona comunitaria"
+}
+
+Resultado:
+Ambos reportes se enviaron correctamente mediante la ruta POST
+/reportes y quedaron guardados en el sistema, cada uno con su
+propio id. Al consultar la ruta GET /reportes, el servidor devolvió
+la lista completa con los dos reportes registrados, confirmando que
+todo funcionó correctamente.
