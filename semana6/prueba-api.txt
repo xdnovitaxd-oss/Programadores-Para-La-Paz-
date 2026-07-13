@@ -1,0 +1,22 @@
+Prueba de la ruta POST /registro
+
+Petición enviada:
+{
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+Respuesta del servidor:
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+Explicación:
+El servidor recibió correctamente los datos enviados en el cuerpo (body)
+de la petición POST gracias a express.json(), que permite leer JSON.
+Luego, usando req.body, tomó los valores "nombre" y "mensaje" y los
+devolvió junto con un campo "estado" que confirma que los datos
+llegaron bien. Esto demuestra que la ruta /registro está funcionando
+correctamente tanto para recibir como para responder datos en formato JSON.

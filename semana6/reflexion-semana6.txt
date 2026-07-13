@@ -1,0 +1,11 @@
+Es importante que las plataformas tecnológicas reciban reportes
+ciudadanos de forma estructurada porque esto permite procesarlos
+de manera rápida y ordenada. Cuando la información llega en un
+formato definido, como JSON, con campos claros (tipo, descripción,
+ubicación), el sistema puede clasificarla y dirigirla al área
+correspondiente sin interpretación manual. Esto agiliza la
+respuesta de las entidades encargadas y evita que los reportes
+se pierdan. Además, facilita generar estadísticas y detectar
+patrones, como identificar zonas con más fallas recurrentes. En
+resumen, la estructura mejora la eficiencia técnica y fortalece
+la confianza de la ciudadanía en que sus reportes tendrán acción.
